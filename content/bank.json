@@ -1,5 +1,35 @@
 [
  {
+  "id": "empty-gym",
+  "hook": [
+   "EMPTY GYM.",
+   "FULL FOCUS."
+  ],
+  "mid": "NO DAYS OFF.",
+  "product": "nobody-claps-tee-black",
+  "line": "Empty gym. Full focus."
+ },
+ {
+  "id": "unseen-hours",
+  "hook": [
+   "THE HOURS",
+   "NOBODY SEES"
+  ],
+  "mid": "BUILD WHO YOU ARE.",
+  "product": "done-in-silence-hoodie-black",
+  "line": "The hours nobody sees build who you are."
+ },
+ {
+  "id": "one-more",
+  "hook": [
+   "ONE MORE REP.",
+   "NOBODY'S COUNTING."
+  ],
+  "mid": "YOU ARE.",
+  "product": "done-in-silence-tee-black",
+  "line": "One more rep. Nobody's counting. You are."
+ },
+ {
   "id": "nobody-sees-5am",
   "hook": [
    "NOBODY SEES",
@@ -108,36 +138,6 @@
   "mid": "DO IT ANYWAY.",
   "product": "done-in-silence-tee-black",
   "line": "Your best work gets zero likes. Do it anyway."
- },
- {
-  "id": "empty-gym",
-  "hook": [
-   "EMPTY GYM.",
-   "FULL FOCUS."
-  ],
-  "mid": "NO DAYS OFF.",
-  "product": "nobody-claps-tee-black",
-  "line": "Empty gym. Full focus."
- },
- {
-  "id": "unseen-hours",
-  "hook": [
-   "THE HOURS",
-   "NOBODY SEES"
-  ],
-  "mid": "BUILD WHO YOU ARE.",
-  "product": "done-in-silence-hoodie-black",
-  "line": "The hours nobody sees build who you are."
- },
- {
-  "id": "one-more",
-  "hook": [
-   "ONE MORE REP.",
-   "NOBODY'S COUNTING."
-  ],
-  "mid": "YOU ARE.",
-  "product": "done-in-silence-tee-black",
-  "line": "One more rep. Nobody's counting. You are."
  },
  {
   "id": "silent-grind",
@@ -298,5 +298,155 @@
   "mid": "JUST WORK.",
   "product": "nobody-claps-tee-black",
   "line": "No witnesses. No excuses. Just work."
+ },
+ {
+  "id": "still-showed",
+  "hook": [
+   "TIRED. ALONE.",
+   "STILL SHOWED UP."
+  ],
+  "mid": "NOBODY SAW IT.",
+  "product": "nobody-claps-tee-black",
+  "line": "Tired. Alone. Still showed up."
+ },
+ {
+  "id": "cold-dark",
+  "hook": [
+   "COLD. DARK.",
+   "5:30 AM."
+  ],
+  "mid": "STILL HERE.",
+  "product": "done-in-silence-hoodie-black",
+  "line": "Cold. Dark. 5:30am. Still here."
+ },
+ {
+  "id": "quiet-wins",
+  "hook": [
+   "QUIET WORK.",
+   "QUIET WINS."
+  ],
+  "mid": "NO ANNOUNCEMENT.",
+  "product": "done-in-silence-tee-black",
+  "line": "Quiet work. Quiet wins."
+ },
+ {
+  "id": "no-one-asked",
+  "hook": [
+   "NO ONE ASKED.",
+   "I SHOWED UP ANYWAY."
+  ],
+  "mid": "EVERY DAY.",
+  "product": "nobody-claps-tee-black",
+  "line": "No one asked. I showed up anyway."
+ },
+ {
+  "id": "phone-off",
+  "hook": [
+   "PHONE OFF.",
+   "HEAD DOWN."
+  ],
+  "mid": "WORK.",
+  "product": "done-in-silence-hoodie-black",
+  "line": "Phone off. Head down. Work."
+ },
+ {
+  "id": "they-party",
+  "hook": [
+   "THEY'RE OUT.",
+   "YOU'RE BUILDING."
+  ],
+  "mid": "KEEP QUIET.",
+  "product": "done-in-silence-tee-black",
+  "line": "They're out. You're building."
+ },
+ {
+  "id": "alone-gym",
+  "hook": [
+   "JUST ME",
+   "AND THE BAR."
+  ],
+  "mid": "NO AUDIENCE.",
+  "product": "nobody-claps-tee-black",
+  "line": "Just me and the bar."
+ },
+ {
+  "id": "dont-post",
+  "hook": [
+   "DON'T POST IT.",
+   "PROVE IT."
+  ],
+  "mid": "DONE IN SILENCE.",
+  "product": "done-in-silence-hoodie-black",
+  "line": "Don't post it. Prove it."
+ },
+ {
+  "id": "sunday",
+  "hook": [
+   "SUNDAY 7AM.",
+   "EMPTY STREETS."
+  ],
+  "mid": "REP 1.",
+  "product": "done-in-silence-tee-black",
+  "line": "Sunday 7am. Empty streets. Rep 1."
+ },
+ {
+  "id": "still-going",
+  "hook": [
+   "NOBODY NOTICED",
+   "I DIDN'T STOP."
+  ],
+  "mid": "STILL GOING.",
+  "product": "nobody-claps-tee-black",
+  "line": "Nobody noticed I didn't stop."
+ },
+ {
+  "id": "quiet-mind",
+  "hook": [
+   "LOUD WORLD.",
+   "QUIET MIND."
+  ],
+  "mid": "HEAVY REPS.",
+  "product": "done-in-silence-hoodie-black",
+  "line": "Loud world. Quiet mind. Heavy reps."
+ },
+ {
+  "id": "rain-run",
+  "hook": [
+   "RAIN DOESN'T",
+   "CANCEL DISCIPLINE."
+  ],
+  "mid": "GO ANYWAY.",
+  "product": "done-in-silence-tee-black",
+  "line": "Rain doesn't cancel discipline."
+ },
+ {
+  "id": "unseen",
+  "hook": [
+   "UNSEEN.",
+   "UNBOTHERED."
+  ],
+  "mid": "UNSTOPPABLE.",
+  "product": "nobody-claps-tee-black",
+  "line": "Unseen. Unbothered. Unstoppable."
+ },
+ {
+  "id": "tired-anyway",
+  "hook": [
+   "TOO TIRED?",
+   "GOOD. GO ANYWAY."
+  ],
+  "mid": "THAT'S THE REP.",
+  "product": "done-in-silence-hoodie-black",
+  "line": "Too tired? Good. Go anyway."
+ },
+ {
+  "id": "no-shortcuts2",
+  "hook": [
+   "NO SHORTCUTS.",
+   "NO WITNESSES."
+  ],
+  "mid": "JUST THE WORK.",
+  "product": "done-in-silence-tee-black",
+  "line": "No shortcuts. No witnesses. Just the work."
  }
 ]
