@@ -1,106 +1,29 @@
 [
  {
-  "id": "empty-gym",
+  "id": "raining-2",
+  "type": "product",
   "hook": [
-   "EMPTY GYM.",
-   "FULL FOCUS."
+   "RAINING. TIRED.",
+   "STILL SHOWED UP."
   ],
-  "mid": "NO DAYS OFF.",
-  "product": "nobody-claps-tee-black",
-  "line": "Empty gym. Full focus."
- },
- {
-  "id": "unseen-hours",
-  "hook": [
-   "THE HOURS",
-   "NOBODY SEES"
-  ],
-  "mid": "BUILD WHO YOU ARE.",
-  "product": "done-in-silence-hoodie-black",
-  "line": "The hours nobody sees build who you are."
- },
- {
-  "id": "one-more",
-  "hook": [
-   "ONE MORE REP.",
-   "NOBODY'S COUNTING."
-  ],
-  "mid": "YOU ARE.",
-  "product": "done-in-silence-tee-black",
-  "line": "One more rep. Nobody's counting. You are."
- },
- {
-  "id": "nobody-sees-5am",
-  "hook": [
-   "NOBODY SEES",
-   "THE 5AM REPS."
-  ],
-  "mid": "THAT IS THE POINT.",
-  "product": "done-in-silence-hoodie-black",
-  "line": "Nobody sees the 5am reps. That's the point."
- },
- {
-  "id": "no-audience",
-  "hook": [
-   "NO AUDIENCE.",
-   "NO APPLAUSE."
-  ],
-  "mid": "JUST REPS.",
-  "product": "done-in-silence-tee-black",
-  "line": "No audience. No applause. Just reps."
- },
- {
-  "id": "pov-alone",
-  "hook": [
-   "POV: YOU TRAIN",
-   "WHEN NOBODY WATCHES."
-  ],
-  "mid": "DO IT ANYWAY.",
-  "product": "nobody-claps-tee-black",
-  "line": "POV: you train when nobody's watching."
- },
- {
-  "id": "they-sleep",
-  "hook": [
-   "THEY'RE ASLEEP.",
-   "YOU'RE ON REP 40."
-  ],
-  "mid": "STAY QUIET.",
-  "product": "done-in-silence-hoodie-black",
-  "line": "They're asleep. You're on rep 40."
- },
- {
-  "id": "day-1",
-  "hook": [
-   "DAY 1 FEELS",
-   "LIKE NOTHING."
-  ],
-  "mid": "DAY 365 DOESN'T.",
-  "product": "done-in-silence-tee-black",
-  "line": "Day 1 feels like nothing. Day 365 doesn't."
- },
- {
-  "id": "dont-announce",
-  "hook": [
-   "DON'T ANNOUNCE IT.",
-   "JUST DO IT."
-  ],
-  "mid": "LET IT SHOW.",
-  "product": "nobody-claps-tee-black",
-  "line": "Don't announce it. Let it show."
- },
- {
-  "id": "rain",
-  "hook": [
-   "RAINING.",
-   "TIRED. ALONE."
-  ],
-  "mid": "STILL SHOWED UP.",
+  "mid": "NOBODY SAW IT.",
   "product": "done-in-silence-hoodie-black",
   "line": "Raining. Tired. Alone. Still showed up."
  },
  {
-  "id": "quiet-work",
+  "id": "announce-2",
+  "type": "product",
+  "hook": [
+   "DON'T ANNOUNCE IT.",
+   "LET IT SHOW."
+  ],
+  "mid": "QUIETLY.",
+  "product": "nobody-claps-tee-black",
+  "line": "Don't announce it. Let it show."
+ },
+ {
+  "id": "silence-2",
+  "type": "product",
   "hook": [
    "MOVE IN SILENCE.",
    "LET RESULTS TALK."
@@ -110,6 +33,127 @@
   "line": "Move in silence. Let results talk."
  },
  {
+  "id": "empty-gym",
+  "hook": [
+   "EMPTY GYM.",
+   "FULL FOCUS."
+  ],
+  "mid": "NO DAYS OFF.",
+  "product": "nobody-claps-tee-black",
+  "line": "Empty gym. Full focus.",
+  "type": "product"
+ },
+ {
+  "id": "unseen-hours",
+  "hook": [
+   "THE HOURS",
+   "NOBODY SEES"
+  ],
+  "mid": "BUILD WHO YOU ARE.",
+  "product": "done-in-silence-hoodie-black",
+  "line": "The hours nobody sees build who you are.",
+  "type": "product"
+ },
+ {
+  "id": "one-more",
+  "hook": [
+   "ONE MORE REP.",
+   "NOBODY'S COUNTING."
+  ],
+  "mid": "YOU ARE.",
+  "product": "done-in-silence-tee-black",
+  "line": "One more rep. Nobody's counting. You are.",
+  "type": "product"
+ },
+ {
+  "id": "nobody-sees-5am",
+  "hook": [
+   "NOBODY SEES",
+   "THE 5AM REPS."
+  ],
+  "mid": "THAT IS THE POINT.",
+  "product": "done-in-silence-hoodie-black",
+  "line": "Nobody sees the 5am reps. That's the point.",
+  "type": "product"
+ },
+ {
+  "id": "no-audience",
+  "hook": [
+   "NO AUDIENCE.",
+   "NO APPLAUSE."
+  ],
+  "mid": "JUST REPS.",
+  "product": "done-in-silence-tee-black",
+  "line": "No audience. No applause. Just reps.",
+  "type": "product"
+ },
+ {
+  "id": "pov-alone",
+  "hook": [
+   "POV: YOU TRAIN",
+   "WHEN NOBODY WATCHES."
+  ],
+  "mid": "DO IT ANYWAY.",
+  "product": "nobody-claps-tee-black",
+  "line": "POV: you train when nobody's watching.",
+  "type": "product"
+ },
+ {
+  "id": "they-sleep",
+  "hook": [
+   "THEY'RE ASLEEP.",
+   "YOU'RE ON REP 40."
+  ],
+  "mid": "STAY QUIET.",
+  "product": "done-in-silence-hoodie-black",
+  "line": "They're asleep. You're on rep 40.",
+  "type": "product"
+ },
+ {
+  "id": "day-1",
+  "hook": [
+   "DAY 1 FEELS",
+   "LIKE NOTHING."
+  ],
+  "mid": "DAY 365 DOESN'T.",
+  "product": "done-in-silence-tee-black",
+  "line": "Day 1 feels like nothing. Day 365 doesn't.",
+  "type": "product"
+ },
+ {
+  "id": "dont-announce",
+  "hook": [
+   "DON'T ANNOUNCE IT.",
+   "JUST DO IT."
+  ],
+  "mid": "LET IT SHOW.",
+  "product": "nobody-claps-tee-black",
+  "line": "Don't announce it. Let it show.",
+  "type": "product"
+ },
+ {
+  "id": "rain",
+  "hook": [
+   "RAINING.",
+   "TIRED. ALONE."
+  ],
+  "mid": "STILL SHOWED UP.",
+  "product": "done-in-silence-hoodie-black",
+  "line": "Raining. Tired. Alone. Still showed up.",
+  "type": "product"
+ },
+ {
+  "id": "quiet-work",
+  "hook": [
+   "MOVE IN SILENCE.",
+   "LET RESULTS TALK."
+  ],
+  "mid": "DONE IN SILENCE.",
+  "product": "done-in-silence-tee-black",
+  "line": "Move in silence. Let results talk.",
+  "type": "product"
+ },
+ {
   "id": "rep-one",
   "hook": [
    "EVERY CHAMPION",
@@ -117,7 +161,8 @@
   ],
   "mid": "NOBODY CLAPPED.",
   "product": "nobody-claps-tee-black",
-  "line": "Every champion started at rep 1. Nobody clapped."
+  "line": "Every champion started at rep 1. Nobody clapped.",
+  "type": "product"
  },
  {
   "id": "motivation-lies",
@@ -127,7 +172,8 @@
   ],
   "mid": "BUILD IT QUIETLY.",
   "product": "done-in-silence-hoodie-black",
-  "line": "Motivation fades. Discipline stays."
+  "line": "Motivation fades. Discipline stays.",
+  "type": "product"
  },
  {
   "id": "no-likes",
@@ -137,7 +183,8 @@
   ],
   "mid": "DO IT ANYWAY.",
   "product": "done-in-silence-tee-black",
-  "line": "Your best work gets zero likes. Do it anyway."
+  "line": "Your best work gets zero likes. Do it anyway.",
+  "type": "product"
  },
  {
   "id": "silent-grind",
@@ -147,7 +194,8 @@
   ],
   "mid": "STAY SILENT.",
   "product": "nobody-claps-tee-black",
-  "line": "They talk. You train."
+  "line": "They talk. You train.",
+  "type": "product"
  },
  {
   "id": "cold-morning",
@@ -157,7 +205,8 @@
   ],
   "mid": "DONE IN SILENCE.",
   "product": "done-in-silence-hoodie-black",
-  "line": "6am. -2°C. No excuses."
+  "line": "6am. -2°C. No excuses.",
+  "type": "product"
  },
  {
   "id": "not-for-them",
@@ -167,7 +216,8 @@
   ],
   "mid": "FOR YOU.",
   "product": "done-in-silence-tee-black",
-  "line": "Not for likes. Not for them. For you."
+  "line": "Not for likes. Not for them. For you.",
+  "type": "product"
  },
  {
   "id": "small-steps",
@@ -177,7 +227,8 @@
   ],
   "mid": "START TODAY.",
   "product": "nobody-claps-tee-black",
-  "line": "365 small reps beat one big plan."
+  "line": "365 small reps beat one big plan.",
+  "type": "product"
  },
  {
   "id": "lonely",
@@ -187,7 +238,8 @@
   ],
   "mid": "KEEP GOING.",
   "product": "done-in-silence-hoodie-black",
-  "line": "It gets lonely. Keep going."
+  "line": "It gets lonely. Keep going.",
+  "type": "product"
  },
  {
   "id": "prove",
@@ -197,7 +249,8 @@
   ],
   "mid": "QUIETLY.",
   "product": "done-in-silence-tee-black",
-  "line": "Nothing to prove. Everything to build."
+  "line": "Nothing to prove. Everything to build.",
+  "type": "product"
  },
  {
   "id": "tally",
@@ -207,7 +260,8 @@
   ],
   "mid": "COUNT THEM.",
   "product": "nobody-claps-tee-black",
-  "line": "Every line is a day you showed up."
+  "line": "Every line is a day you showed up.",
+  "type": "product"
  },
  {
   "id": "late-night",
@@ -217,7 +271,8 @@
   ],
   "mid": "NOBODY KNOWS.",
   "product": "done-in-silence-hoodie-black",
-  "line": "Midnight. Still working. Nobody knows."
+  "line": "Midnight. Still working. Nobody knows.",
+  "type": "product"
  },
  {
   "id": "results",
@@ -227,7 +282,8 @@
   ],
   "mid": "DONE IN SILENCE.",
   "product": "done-in-silence-tee-black",
-  "line": "Silent work. Loud results."
+  "line": "Silent work. Loud results.",
+  "type": "product"
  },
  {
   "id": "no-hype",
@@ -237,7 +293,8 @@
   ],
   "mid": "JUST REPS.",
   "product": "nobody-claps-tee-black",
-  "line": "No hype. No shortcuts. Just reps."
+  "line": "No hype. No shortcuts. Just reps.",
+  "type": "product"
  },
  {
   "id": "future-you",
@@ -247,7 +304,8 @@
   ],
   "mid": "DON'T SKIP.",
   "product": "done-in-silence-hoodie-black",
-  "line": "Future you is watching. Don't skip."
+  "line": "Future you is watching. Don't skip.",
+  "type": "product"
  },
  {
   "id": "bad-day",
@@ -257,7 +315,8 @@
   ],
   "mid": "ESPECIALLY TODAY.",
   "product": "done-in-silence-tee-black",
-  "line": "Bad day? Do the reps anyway."
+  "line": "Bad day? Do the reps anyway.",
+  "type": "product"
  },
  {
   "id": "doubt",
@@ -267,7 +326,8 @@
   ],
   "mid": "LET IT SHOW.",
   "product": "nobody-claps-tee-black",
-  "line": "They doubted. You stayed quiet."
+  "line": "They doubted. You stayed quiet.",
+  "type": "product"
  },
  {
   "id": "streak",
@@ -277,7 +337,8 @@
   ],
   "mid": "ONE MORE DAY.",
   "product": "done-in-silence-hoodie-black",
-  "line": "Don't break the streak."
+  "line": "Don't break the streak.",
+  "type": "product"
  },
  {
   "id": "ordinary",
@@ -287,7 +348,8 @@
   ],
   "mid": "STAY CONSISTENT.",
   "product": "done-in-silence-tee-black",
-  "line": "Ordinary days build an extraordinary you."
+  "line": "Ordinary days build an extraordinary you.",
+  "type": "product"
  },
  {
   "id": "no-witness",
@@ -297,7 +359,8 @@
   ],
   "mid": "JUST WORK.",
   "product": "nobody-claps-tee-black",
-  "line": "No witnesses. No excuses. Just work."
+  "line": "No witnesses. No excuses. Just work.",
+  "type": "product"
  },
  {
   "id": "still-showed",
@@ -307,7 +370,8 @@
   ],
   "mid": "NOBODY SAW IT.",
   "product": "nobody-claps-tee-black",
-  "line": "Tired. Alone. Still showed up."
+  "line": "Tired. Alone. Still showed up.",
+  "type": "product"
  },
  {
   "id": "cold-dark",
@@ -317,7 +381,8 @@
   ],
   "mid": "STILL HERE.",
   "product": "done-in-silence-hoodie-black",
-  "line": "Cold. Dark. 5:30am. Still here."
+  "line": "Cold. Dark. 5:30am. Still here.",
+  "type": "product"
  },
  {
   "id": "quiet-wins",
@@ -327,7 +392,8 @@
   ],
   "mid": "NO ANNOUNCEMENT.",
   "product": "done-in-silence-tee-black",
-  "line": "Quiet work. Quiet wins."
+  "line": "Quiet work. Quiet wins.",
+  "type": "product"
  },
  {
   "id": "no-one-asked",
@@ -337,7 +403,8 @@
   ],
   "mid": "EVERY DAY.",
   "product": "nobody-claps-tee-black",
-  "line": "No one asked. I showed up anyway."
+  "line": "No one asked. I showed up anyway.",
+  "type": "product"
  },
  {
   "id": "phone-off",
@@ -347,7 +414,8 @@
   ],
   "mid": "WORK.",
   "product": "done-in-silence-hoodie-black",
-  "line": "Phone off. Head down. Work."
+  "line": "Phone off. Head down. Work.",
+  "type": "product"
  },
  {
   "id": "they-party",
@@ -357,7 +425,8 @@
   ],
   "mid": "KEEP QUIET.",
   "product": "done-in-silence-tee-black",
-  "line": "They're out. You're building."
+  "line": "They're out. You're building.",
+  "type": "product"
  },
  {
   "id": "alone-gym",
@@ -367,7 +436,8 @@
   ],
   "mid": "NO AUDIENCE.",
   "product": "nobody-claps-tee-black",
-  "line": "Just me and the bar."
+  "line": "Just me and the bar.",
+  "type": "product"
  },
  {
   "id": "dont-post",
@@ -377,7 +447,8 @@
   ],
   "mid": "DONE IN SILENCE.",
   "product": "done-in-silence-hoodie-black",
-  "line": "Don't post it. Prove it."
+  "line": "Don't post it. Prove it.",
+  "type": "product"
  },
  {
   "id": "sunday",
@@ -387,7 +458,8 @@
   ],
   "mid": "REP 1.",
   "product": "done-in-silence-tee-black",
-  "line": "Sunday 7am. Empty streets. Rep 1."
+  "line": "Sunday 7am. Empty streets. Rep 1.",
+  "type": "product"
  },
  {
   "id": "still-going",
@@ -397,7 +469,8 @@
   ],
   "mid": "STILL GOING.",
   "product": "nobody-claps-tee-black",
-  "line": "Nobody noticed I didn't stop."
+  "line": "Nobody noticed I didn't stop.",
+  "type": "product"
  },
  {
   "id": "quiet-mind",
@@ -407,7 +480,8 @@
   ],
   "mid": "HEAVY REPS.",
   "product": "done-in-silence-hoodie-black",
-  "line": "Loud world. Quiet mind. Heavy reps."
+  "line": "Loud world. Quiet mind. Heavy reps.",
+  "type": "product"
  },
  {
   "id": "rain-run",
@@ -417,7 +491,8 @@
   ],
   "mid": "GO ANYWAY.",
   "product": "done-in-silence-tee-black",
-  "line": "Rain doesn't cancel discipline."
+  "line": "Rain doesn't cancel discipline.",
+  "type": "product"
  },
  {
   "id": "unseen",
@@ -427,7 +502,8 @@
   ],
   "mid": "UNSTOPPABLE.",
   "product": "nobody-claps-tee-black",
-  "line": "Unseen. Unbothered. Unstoppable."
+  "line": "Unseen. Unbothered. Unstoppable.",
+  "type": "product"
  },
  {
   "id": "tired-anyway",
@@ -437,7 +513,8 @@
   ],
   "mid": "THAT'S THE REP.",
   "product": "done-in-silence-hoodie-black",
-  "line": "Too tired? Good. Go anyway."
+  "line": "Too tired? Good. Go anyway.",
+  "type": "product"
  },
  {
   "id": "no-shortcuts2",
@@ -447,6 +524,207 @@
   ],
   "mid": "JUST THE WORK.",
   "product": "done-in-silence-tee-black",
-  "line": "No shortcuts. No witnesses. Just the work."
+  "line": "No shortcuts. No witnesses. Just the work.",
+  "type": "product"
+ },
+ {
+  "id": "s-nobody-sees",
+  "type": "story",
+  "title": "THINGS NOBODY SEES:",
+  "items": [
+   "THE 5AM ALARM.",
+   "THE EMPTY GYM.",
+   "THE MEALS YOU SKIPPED.",
+   "THE NIGHTS YOU STAYED IN.",
+   "THE REPS YOU DID ANYWAY."
+  ],
+  "product": "done-in-silence-hoodie-black",
+  "line": "Things nobody sees. But they build you."
+ },
+ {
+  "id": "s-quiet-rules",
+  "type": "story",
+  "title": "5 RULES OF QUIET WORK:",
+  "items": [
+   "DON'T ANNOUNCE IT.",
+   "DON'T WAIT FOR MOTIVATION.",
+   "SHOW UP TIRED.",
+   "COUNT YOUR REPS, NOT LIKES.",
+   "LET RESULTS TALK."
+  ],
+  "product": "done-in-silence-tee-black",
+  "line": "5 rules of quiet work."
+ },
+ {
+  "id": "s-when-alone",
+  "type": "story",
+  "title": "WHEN NOBODY'S WATCHING:",
+  "items": [
+   "YOU STILL TRAIN.",
+   "YOU STILL STUDY.",
+   "YOU STILL SHOW UP.",
+   "THAT'S WHO YOU ARE."
+  ],
+  "product": "nobody-claps-tee-black",
+  "line": "Who are you when nobody's watching?"
+ },
+ {
+  "id": "s-signs",
+  "type": "story",
+  "title": "SIGNS YOU'RE GETTING BETTER:",
+  "items": [
+   "YOU TALK LESS.",
+   "YOU TRAIN MORE.",
+   "YOU STOPPED EXPLAINING.",
+   "YOU STOPPED WAITING."
+  ],
+  "product": "done-in-silence-hoodie-black",
+  "line": "Signs you're quietly getting better."
+ },
+ {
+  "id": "s-stop",
+  "type": "story",
+  "title": "STOP DOING THIS:",
+  "items": [
+   "POSTING YOUR PLANS.",
+   "WAITING FOR MONDAY.",
+   "SKIPPING BAD DAYS.",
+   "NEEDING APPLAUSE."
+  ],
+  "product": "done-in-silence-tee-black",
+  "line": "Stop doing this. Start doing the reps."
+ },
+ {
+  "id": "s-day",
+  "type": "story",
+  "title": "A DISCIPLINED DAY:",
+  "items": [
+   "5:30 — UP.",
+   "6:00 — TRAIN.",
+   "9:00 — WORK.",
+   "22:00 — PHONE OFF.",
+   "REPEAT. QUIETLY."
+  ],
+  "product": "nobody-claps-tee-black",
+  "line": "A disciplined day. Repeat quietly."
+ },
+ {
+  "id": "s-truth",
+  "type": "story",
+  "title": "HARD TRUTHS:",
+  "items": [
+   "NOBODY IS COMING.",
+   "MOTIVATION LIES.",
+   "DISCIPLINE PAYS.",
+   "SILENCE WINS."
+  ],
+  "product": "done-in-silence-hoodie-black",
+  "line": "Hard truths nobody tells you."
+ },
+ {
+  "id": "s-lonely",
+  "type": "story",
+  "title": "THE LONELY PART:",
+  "items": [
+   "EARLY MORNINGS.",
+   "SAYING NO.",
+   "LEAVING EARLY.",
+   "DOING IT ALONE.",
+   "WORTH IT."
+  ],
+  "product": "done-in-silence-tee-black",
+  "line": "The lonely part is the important part."
+ },
+ {
+  "id": "s-why",
+  "type": "story",
+  "title": "WHY I TRAIN AT 5AM:",
+  "items": [
+   "NO CROWD.",
+   "NO EXCUSES.",
+   "NO NOISE.",
+   "JUST ME AND THE WORK."
+  ],
+  "product": "nobody-claps-tee-black",
+  "line": "Why I train at 5am."
+ },
+ {
+  "id": "s-before",
+  "type": "story",
+  "title": "BEFORE YOU QUIT:",
+  "items": [
+   "REMEMBER DAY 1.",
+   "REMEMBER WHY.",
+   "DO ONE MORE REP.",
+   "THEN DECIDE."
+  ],
+  "product": "done-in-silence-hoodie-black",
+  "line": "Read this before you quit."
+ },
+ {
+  "id": "s-habits",
+  "type": "story",
+  "title": "QUIET HABITS THAT CHANGE YOU:",
+  "items": [
+   "SLEEP EARLY.",
+   "TRAIN DAILY.",
+   "READ 10 PAGES.",
+   "SPEAK LESS.",
+   "STACK THE DAYS."
+  ],
+  "product": "done-in-silence-tee-black",
+  "line": "Quiet habits that change everything."
+ },
+ {
+  "id": "s-they",
+  "type": "story",
+  "title": "THEY SAW THE RESULT.",
+  "items": [
+   "THEY DIDN'T SEE",
+   "THE 300 MORNINGS.",
+   "THE COLD.",
+   "THE DOUBT."
+  ],
+  "product": "nobody-claps-tee-black",
+  "line": "They saw the result. Not the 300 mornings."
+ },
+ {
+  "id": "s-raining",
+  "type": "story",
+  "title": "IT WAS RAINING.",
+  "items": [
+   "I WAS TIRED.",
+   "NOBODY KNEW.",
+   "NOBODY CARED.",
+   "I STILL SHOWED UP."
+  ],
+  "product": "done-in-silence-hoodie-black",
+  "line": "Raining. Tired. Alone. Still showed up."
+ },
+ {
+  "id": "s-announce",
+  "type": "story",
+  "title": "DON'T ANNOUNCE:",
+  "items": [
+   "YOUR GOALS.",
+   "YOUR PLANS.",
+   "YOUR DIET.",
+   "JUST LET IT SHOW."
+  ],
+  "product": "done-in-silence-tee-black",
+  "line": "Don't announce it. Let it show."
+ },
+ {
+  "id": "s-silence",
+  "type": "story",
+  "title": "MOVE IN SILENCE:",
+  "items": [
+   "TRAIN.",
+   "LEARN.",
+   "BUILD.",
+   "LET RESULTS TALK."
+  ],
+  "product": "nobody-claps-tee-black",
+  "line": "Move in silence. Let results talk."
  }
 ]

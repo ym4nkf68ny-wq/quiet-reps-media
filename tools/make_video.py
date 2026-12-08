@@ -48,38 +48,73 @@ def tee_frame(theta):
         kn=k+(1 if relD>0 else -1); b=_view(kn,math.radians(relD-(90 if relD>0 else -90)))
         bl=Image.new('RGBA',(W,H),(0,0,0,0)); bl.alpha_composite(b,(int(W/2-b.width/2),CY-500)); al=Image.blend(al,bl,bw)
     im.alpha_composite(al); return im
-hook=spec['hook']; mid=spec.get('mid','DO IT ANYWAY.')
-T1=1.7; T2=T1+1.9; DUR=T2+6.0
-p=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-c:v','libx264','-preset','veryfast','-crf','24','-pix_fmt','yuv420p',f'{tmp}/v.mp4'],stdin=subprocess.PIPE)
-hf=[fit(l,black) for l in hook]; y0=900-70*len(hook)
-for f in range(int(DUR*FPS)):
-    t=f/FPS; im=Image.new('RGBA',(W,H),(8,8,8,255)); d=ImageDraw.Draw(im)
-    if t<T1:
-        out=1-ease((t-(T1-0.2))/0.2); z=1+0.04*(1-ease(t/0.5))
-        for i,l in enumerate(hook): text(d,y0+i*140,l,hf[i],out,track=4)
-        if z>1.001:
-            c=im.resize((int(W*z),int(H*z))); im=c.crop(((c.width-W)//2,(c.height-H)//2,(c.width-W)//2+W,(c.height-H)//2+H)); d=ImageDraw.Draw(im)
-    elif t<T2:
-        tt=t-T1; a=1-ease((tt-1.7)/0.2); n=min(4,int(tt/0.18)+1); sl=ease((tt-0.75)/0.2) if tt>0.75 else 0
-        tally(d,W/2,860,380,30,n,a,sl); text(d,1180,mid,fit(mid,bold),ease((tt-0.9)/0.3)*a,track=10)
-    else:
-        tt=t-T2; a=ease(tt/0.3); x=max(0,min(1,(tt-0.4)/3.4)); rot=(0.5-0.5*math.cos(math.pi*x))*TURN
-        im=Image.blend(im,tee_frame(rot),a); d=ImageDraw.Draw(im)
-        text(d,330,'QUIET REPS',black,ease((tt-0.2)/0.4),track=14)
-        text(d,470,'DONE IN SILENCE.',light,ease((tt-0.5)/0.4),col=170,track=12)
-        text(d,1650,'-15% CODE FIRSTREP',small,ease((tt-3.8)/0.4),col=230,track=6)
-        text(d,1720,'link in bio',small,ease((tt-4.0)/0.4),col=170,track=6)
-    g=Image.fromarray(grain[f%6]).resize((W,H)).convert('L')
-    rgb=np.array(im.convert('RGB'),dtype=np.int16)+np.array(g,dtype=np.int16)[...,None]-9
-    p.stdin.write(np.clip(rgb,0,255).astype(np.uint8).tobytes())
-p.stdin.close(); p.wait()
+STORY=spec.get('type')=='story'
+hook=spec.get('hook',['']); mid=spec.get('mid','DO IT ANYWAY.')
+if STORY:
+    title=spec['title']; items=spec['items']; PER=1.9
+    T0=2.2; TE=T0+PER*len(items); DUR=TE+3.2
+    tf=fit(title,bold,900)
+    hero=VIEWS[2 if TURN==540 else 0].resize((760,760),Image.LANCZOS)
+    p=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-c:v','libx264','-preset','veryfast','-crf','24','-pix_fmt','yuv420p',f'{tmp}/v.mp4'],stdin=subprocess.PIPE)
+    for f in range(int(DUR*FPS)):
+        t=f/FPS; im=Image.new('RGBA',(W,H),(8,8,8,255)); d=ImageDraw.Draw(im)
+        if t<TE:
+            ty=360 if t>=T0 else 820
+            if t<T0: text(d,ty,title,fit(title,black,900),1,track=4)
+            else:
+                text(d,ty,title,tf,1-0*t,col=150,track=6)
+                k=min(len(items)-1,int((t-T0)/PER)); lt=t-T0-k*PER
+                tally(d,W/2,760,170,14,min(4,k+1),1,1 if k>=4 else 0)
+                fi=fit(items[k],black,900)
+                text(d,960,items[k],fi,min(1,ease(lt/0.25))*(1-ease((lt-PER+0.2)/0.2)),track=4)
+        else:
+            tt=t-TE; a=ease(tt/0.4); im=Image.blend(im,GLOW,a*0.8); d=ImageDraw.Draw(im)
+            h2=hero.copy(); h2.putalpha(h2.getchannel('A').point(lambda v:int(v*a))); im.alpha_composite(h2,(160,700))
+            text(d,330,'QUIET REPS',black,ease((tt-0.1)/0.4),track=14)
+            text(d,470,'DONE IN SILENCE.',light,ease((tt-0.3)/0.4),col=170,track=12)
+            text(d,1560,'-15% CODE FIRSTREP',small,ease((tt-0.6)/0.4),col=230,track=6)
+            text(d,1630,'link in bio',small,ease((tt-0.8)/0.4),col=170,track=6)
+        g=Image.fromarray(grain[f%6]).resize((W,H)).convert('L')
+        rgb=np.array(im.convert('RGB'),dtype=np.int16)+np.array(g,dtype=np.int16)[...,None]-9
+        p.stdin.write(np.clip(rgb,0,255).astype(np.uint8).tobytes())
+    p.stdin.close(); p.wait()
+    T1=T0; T2=TE
+else:
+    T1=2.8; T2=T1+3.6; DUR=T2+8.4
+    p=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-c:v','libx264','-preset','veryfast','-crf','24','-pix_fmt','yuv420p',f'{tmp}/v.mp4'],stdin=subprocess.PIPE)
+    hf=[fit(l,black) for l in hook]; y0=900-70*len(hook)
+    for f in range(int(DUR*FPS)):
+        t=f/FPS; im=Image.new('RGBA',(W,H),(8,8,8,255)); d=ImageDraw.Draw(im)
+        if t<T1:
+            out=1-ease((t-(T1-0.2))/0.2); z=1+0.04*(1-ease(t/0.5))
+            for i,l in enumerate(hook): text(d,y0+i*140,l,hf[i],out,track=4)
+            if z>1.001:
+                c=im.resize((int(W*z),int(H*z))); im=c.crop(((c.width-W)//2,(c.height-H)//2,(c.width-W)//2+W,(c.height-H)//2+H)); d=ImageDraw.Draw(im)
+        elif t<T2:
+            tt=t-T1; a=1-ease((tt-3.2)/0.4); n=min(4,int(tt/0.45)+1); sl=ease((tt-1.9)/0.35) if tt>1.9 else 0
+            tally(d,W/2,860,380,30,n,a,sl); text(d,1180,mid,fit(mid,bold),ease((tt-2.3)/0.5)*a,track=10)
+        else:
+            tt=t-T2; a=ease(tt/0.6); x=max(0,min(1,(tt-0.9)/5.0)); rot=(0.5-0.5*math.cos(math.pi*x))*TURN
+            im=Image.blend(im,tee_frame(rot),a); d=ImageDraw.Draw(im)
+            text(d,330,'QUIET REPS',black,ease((tt-0.2)/0.4),track=14)
+            text(d,470,'DONE IN SILENCE.',light,ease((tt-0.5)/0.4),col=170,track=12)
+            text(d,1650,'-15% CODE FIRSTREP',small,ease((tt-6.0)/0.5),col=230,track=6)
+            text(d,1720,'link in bio',small,ease((tt-6.2)/0.5),col=170,track=6)
+        g=Image.fromarray(grain[f%6]).resize((W,H)).convert('L')
+        rgb=np.array(im.convert('RGB'),dtype=np.int16)+np.array(g,dtype=np.int16)[...,None]-9
+        p.stdin.write(np.clip(rgb,0,255).astype(np.uint8).tobytes())
+    p.stdin.close(); p.wait()
 sr=44100; n=int(sr*DUR); ts=np.arange(n)/sr; bpm=spec.get('beat',0.85)
 aud=(0.10*np.sin(2*np.pi*55*ts)*(0.6+0.4*np.sin(2*np.pi*0.25*ts))+0.05*np.sin(2*np.pi*82.4*ts))*np.minimum(1,ts/1.5)
 def hit(at,freq=48,dec=6,amp=0.8):
     i=int(at*sr); L=int(sr*0.6); x=np.arange(L)/sr; s=amp*np.sin(2*np.pi*(freq+60*np.exp(-x*30))*x)*np.exp(-x*dec); m=max(0,min(L,n-i)); aud[i:i+m]+=s[:m]
 for b in np.arange(0.2,T2,bpm): hit(b,amp=0.35,dec=9); hit(b+0.22,amp=0.25,dec=10)
-for k in range(4): hit(T1+k*0.18,freq=70,amp=0.5,dec=12)
-hit(T1+0.75,freq=40,amp=0.9,dec=4); hit(T2,freq=36,amp=1.0,dec=2.5)
+if STORY:
+    for k in range(len(items)): hit(T1+k*PER,freq=60,amp=0.7,dec=6)
+    hit(T2,freq=36,amp=1.0,dec=2.5)
+else:
+    for k in range(4): hit(T1+k*0.45,freq=70,amp=0.5,dec=12)
+    hit(T1+1.9,freq=40,amp=0.9,dec=4); hit(T2,freq=36,amp=1.0,dec=2.5)
 aud*=np.minimum(1,(DUR-ts)/1.0); aud=np.clip(aud/np.max(np.abs(aud))*0.85,-1,1)
 with wave.open(f'{tmp}/a.wav','w') as w: w.setnchannels(1);w.setsampwidth(2);w.setframerate(sr);w.writeframes((aud*32767).astype(np.int16).tobytes())
 subprocess.run(['ffmpeg','-y','-loglevel','error','-i',f'{tmp}/v.mp4','-i',f'{tmp}/a.wav','-c:v','copy','-c:a','aac','-b:a','160k','-shortest',OUT],check=True)

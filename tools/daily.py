@@ -13,11 +13,15 @@ for part in PLAN.split(';'):
     net,s=part.split('='); slots[net]=[(x.split(':')[0]+':'+x.split(':')[1],int(x.split(':')[2])) for x in s.split(',')]
 need=max(n for v in slots.values() for _,n in v)
 fresh=[b for b in bank if b['id'] not in st['used']]
-if len(fresh)<need: st['used']=[]; fresh=bank[:]   # recycle bank when exhausted
-pick=fresh[:need]; files={}
+order=os.environ.get('ORDER','story,product,story').split(',')
+pick=[]
+for typ in order[:need]:
+    pool=[b for b in fresh if b.get('type','product')==typ and b not in pick] or [b for b in bank if b.get('type','product')==typ and b not in pick]
+    pick.append(pool[0])
+files={}
 for i,b in enumerate(pick,1):
     out=f"videos/{DATE}{os.environ.get('SUF','')}_{b['id']}.mp4"
-    json.dump({"hook":b['hook'],"mid":b['mid'],"product":b['product'],"seed":i+len(st['used'])},open('/tmp/spec.json','w'))
+    spec=dict(b); spec['seed']=i+len(st['used']); json.dump(spec,open('/tmp/spec.json','w'))
     subprocess.run(['python3','tools/make_video.py','/tmp/spec.json',out],check=True); files[i]=(out,b)
 for b in pick: st['used'].append(b['id'])
 json.dump(st,open('content/state.json','w'),indent=1)
@@ -39,7 +43,7 @@ for net,lst in slots.items():
         cap=f"{b['line']} 🤫\n\nQUIET REPS — clothing for the work nobody sees.\nFirst 50 orders: -15% with code FIRSTREP (link in bio).\n\n#quietreps #discipline #gymmotivation #selfimprovement #grindinsilence"
         meta={'tiktok':{"tiktok":{"title":b['line'][:90]}},'instagram':{"instagram":{"type":"reel","shouldShareToFeed":True}},
               'youtube':{"youtube":{"type":"short","title":(b['line']+' #shorts')[:95],"categoryId":"22","privacy":"public","madeForKids":False}}}[net]
-        inp={"channelId":CH[net],"text":cap,"assets":[{"video":{"url":RAW+f,"metadata":{"thumbnailOffset":500}}}],"metadata":meta,
+        inp={"channelId":CH[net],"text":cap,"assets":[{"video":{"url":RAW+f,"metadata":{"thumbnailOffset":300}}}],"metadata":meta,
              "mode":"customScheduled","dueAt":due,"schedulingType":"automatic","needsApproval":False}
         r=subprocess.run(['curl','-s','--max-time','60','https://api.buffer.com','-H','Content-Type: application/json','-H',f'Authorization: Bearer {KEY}','-d',json.dumps({"query":Q,"variables":{"i":inp}})],capture_output=True,text=True)
         d=json.loads(r.stdout)['data']['createPost']; res.append((net,hm,b['id'],d['__typename'],d.get('message')))
