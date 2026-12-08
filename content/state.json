@@ -30,6 +30,9 @@
   "s-quiet-rules",
   "s-when-alone",
   "announce-2",
-  "s-signs"
+  "s-signs",
+  "s-stop",
+  "silence-2",
+  "s-day"
  ]
 }
