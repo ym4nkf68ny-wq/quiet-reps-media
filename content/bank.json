@@ -726,5 +726,170 @@
   ],
   "product": "nobody-claps-tee-black",
   "line": "Move in silence. Let results talk."
+ },
+ {
+  "id": "wet-shoes",
+  "type": "product",
+  "hook": [
+   "WET SHOES.",
+   "WARM HEART."
+  ],
+  "mid": "STILL RUNNING.",
+  "product": "done-in-silence-hoodie-black",
+  "line": "Wet shoes. Still running."
+ },
+ {
+  "id": "no-one-claps2",
+  "type": "product",
+  "hook": [
+   "NO ONE CLAPS",
+   "AT 6AM."
+  ],
+  "mid": "YOU GO ANYWAY.",
+  "product": "nobody-claps-tee-black",
+  "line": "No one claps at 6am. You go anyway."
+ },
+ {
+  "id": "talk-less",
+  "type": "product",
+  "hook": [
+   "TALK LESS.",
+   "LIFT MORE."
+  ],
+  "mid": "DONE IN SILENCE.",
+  "product": "done-in-silence-tee-black",
+  "line": "Talk less. Lift more."
+ },
+ {
+  "id": "hidden-hours",
+  "type": "product",
+  "hook": [
+   "HIDDEN HOURS.",
+   "VISIBLE RESULTS."
+  ],
+  "mid": "BE PATIENT.",
+  "product": "done-in-silence-hoodie-black",
+  "line": "Hidden hours. Visible results."
+ },
+ {
+  "id": "one-percent",
+  "type": "product",
+  "hook": [
+   "1% BETTER.",
+   "EVERY DAY."
+  ],
+  "mid": "NOBODY NOTICES. YET.",
+  "product": "nobody-claps-tee-black",
+  "line": "1% better every day. Nobody notices. Yet."
+ },
+ {
+  "id": "dark-out",
+  "type": "product",
+  "hook": [
+   "IT'S DARK OUT.",
+   "YOU'RE ALREADY UP."
+  ],
+  "mid": "THAT'S THE DIFFERENCE.",
+  "product": "done-in-silence-tee-black",
+  "line": "It's dark out. You're already up."
+ },
+ {
+  "id": "skip-it",
+  "type": "product",
+  "hook": [
+   "YOU COULD SKIP IT.",
+   "NOBODY WOULD KNOW."
+  ],
+  "mid": "YOU WOULD.",
+  "product": "done-in-silence-hoodie-black",
+  "line": "You could skip it. Nobody would know. You would."
+ },
+ {
+  "id": "not-loud",
+  "type": "product",
+  "hook": [
+   "NOT LOUD.",
+   "NOT FAMOUS."
+  ],
+  "mid": "JUST CONSISTENT.",
+  "product": "nobody-claps-tee-black",
+  "line": "Not loud. Not famous. Just consistent."
+ },
+ {
+  "id": "same-time",
+  "type": "product",
+  "hook": [
+   "SAME TIME.",
+   "SAME PLACE. DAILY."
+  ],
+  "mid": "THAT'S THE SECRET.",
+  "product": "done-in-silence-tee-black",
+  "line": "Same time. Same place. Every day."
+ },
+ {
+  "id": "heavy-quiet",
+  "type": "product",
+  "hook": [
+   "HEAVY BAR.",
+   "QUIET ROOM."
+  ],
+  "mid": "WORK.",
+  "product": "done-in-silence-hoodie-black",
+  "line": "Heavy bar. Quiet room."
+ },
+ {
+  "id": "earned",
+  "type": "product",
+  "hook": [
+   "NOT GIVEN.",
+   "EARNED."
+  ],
+  "mid": "QUIETLY.",
+  "product": "nobody-claps-tee-black",
+  "line": "Not given. Earned. Quietly."
+ },
+ {
+  "id": "no-crowd",
+  "type": "product",
+  "hook": [
+   "NO CROWD.",
+   "NO CAMERA."
+  ],
+  "mid": "STILL GIVING 100%.",
+  "product": "done-in-silence-tee-black",
+  "line": "No crowd. No camera. Still giving 100%."
+ },
+ {
+  "id": "tired-good",
+  "type": "product",
+  "hook": [
+   "TIRED IS GOOD.",
+   "QUITTING ISN'T."
+  ],
+  "mid": "ONE MORE.",
+  "product": "done-in-silence-hoodie-black",
+  "line": "Tired is good. Quitting isn't."
+ },
+ {
+  "id": "before-sun",
+  "type": "product",
+  "hook": [
+   "BEFORE THE SUN.",
+   "BEFORE THE NOISE."
+  ],
+  "mid": "BEFORE EVERYONE.",
+  "product": "nobody-claps-tee-black",
+  "line": "Before the sun. Before the noise."
+ },
+ {
+  "id": "work-speaks",
+  "type": "product",
+  "hook": [
+   "LET THE WORK",
+   "DO THE TALKING."
+  ],
+  "mid": "DONE IN SILENCE.",
+  "product": "done-in-silence-tee-black",
+  "line": "Let the work do the talking."
  }
 ]
