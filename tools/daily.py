@@ -21,7 +21,12 @@ for typ in order[:need]:
 files={}
 for i,b in enumerate(pick,1):
     out=f"videos/{DATE}{os.environ.get('SUF','')}_{b['id']}.mp4"
-    spec=dict(b); spec['seed']=i+len(st['used']); json.dump(spec,open('/tmp/spec.json','w'))
+    spec=dict(b); spec['seed']=i+len(st['used'])
+    if os.environ.get('CTA'): spec['cta']=os.environ['CTA']
+    if b.get('type')=='day':
+        n=(datetime.date.fromisoformat(DATE)-datetime.date(2026,12,31)).days; spec['day']=n
+        spec['hook']=[f"DAY {n}/365"]; spec['line']=f"Day {n}/365. {b['line']}"; b=spec; pick[i-1]=b
+    json.dump(spec,open('/tmp/spec.json','w'))
     subprocess.run(['python3','tools/make_video.py','/tmp/spec.json',out],check=True); files[i]=(out,b)
 for b in pick: st['used'].append(b['id'])
 json.dump(st,open('content/state.json','w'),indent=1)
@@ -40,7 +45,7 @@ for net,lst in slots.items():
     for hm,n in lst:
         f,b=files[n]
         due=datetime.datetime.fromisoformat(f"{DATE}T{hm}:00").replace(tzinfo=tz).isoformat()
-        cap=f"{b['line']} 🤫\n\nQUIET REPS — clothing for the work nobody sees.\nFirst 50 orders: -15% with code FIRSTREP (link in bio).\n\n#quietreps #discipline #gymmotivation #selfimprovement #grindinsilence"
+        cap=f"{b['line']} 🤫\n\n{os.environ.get('CAPCTA','How many reps did you do today? Comment 👇')}\n\nQUIET REPS — clothing for the work nobody sees.\nFirst 50 orders: -15% with code FIRSTREP (link in bio).\n\n#quietreps #discipline #gymmotivation #selfimprovement #grindinsilence"
         meta={'tiktok':{"tiktok":{"title":b['line'][:90]}},'instagram':{"instagram":{"type":"reel","shouldShareToFeed":True}},
               'youtube':{"youtube":{"type":"short","title":(b['line']+' #shorts')[:95],"categoryId":"22","privacy":"public","madeForKids":False}}}[net]
         inp={"channelId":CH[net],"text":cap,"assets":[{"video":{"url":RAW+f,"metadata":{"thumbnailOffset":300}}}],"metadata":meta,

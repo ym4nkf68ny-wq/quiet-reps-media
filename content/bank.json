@@ -891,5 +891,311 @@
   "mid": "DONE IN SILENCE.",
   "product": "done-in-silence-tee-black",
   "line": "Let the work do the talking."
+ },
+ {
+  "id": "t-jan1",
+  "type": "teaser",
+  "hook": [
+   "JANUARY 1.",
+   "365 DAYS."
+  ],
+  "mid": "NO AUDIENCE. ARE YOU IN?",
+  "product": "nobody-claps-tee-black",
+  "line": "Starting January 1. 365 days. No audience. Are you in?"
+ },
+ {
+  "id": "t-not-resolution",
+  "type": "teaser",
+  "hook": [
+   "NOT A RESOLUTION.",
+   "A 365-DAY STREAK."
+  ],
+  "mid": "STARTS JAN 1.",
+  "product": "done-in-silence-tee-black",
+  "line": "Not a resolution. A 365-day streak."
+ },
+ {
+  "id": "t-quiet-year",
+  "type": "teaser",
+  "hook": [
+   "2027:",
+   "THE QUIET YEAR."
+  ],
+  "mid": "DONE IN SILENCE.",
+  "product": "done-in-silence-hoodie-black",
+  "line": "2027: the quiet year. 365 reps. Starts Jan 1."
+ },
+ {
+  "id": "t-count",
+  "type": "teaser",
+  "hook": [
+   "WE'LL COUNT",
+   "EVERY DAY. TOGETHER."
+  ],
+  "mid": "DAY 1 IS COMING.",
+  "product": "nobody-claps-tee-black",
+  "line": "We'll count every day. Together. Day 1 is coming."
+ },
+ {
+  "id": "t-no-post",
+  "type": "teaser",
+  "hook": [
+   "NO BIG POST.",
+   "NO ANNOUNCEMENT."
+  ],
+  "mid": "JUST DAY 1.",
+  "product": "done-in-silence-tee-black",
+  "line": "No big post. No announcement. Just Day 1."
+ },
+ {
+  "id": "t-last-days",
+  "type": "teaser",
+  "hook": [
+   "LAST DAYS OF 2026.",
+   "REST NOW."
+  ],
+  "mid": "JAN 1 WE START.",
+  "product": "done-in-silence-hoodie-black",
+  "line": "Last days of 2026. Rest now. Jan 1 we start."
+ },
+ {
+  "id": "d-01",
+  "type": "day",
+  "mid": "NO AUDIENCE. JUST REPS.",
+  "product": "nobody-claps-tee-black",
+  "line": "No audience. Just reps.",
+  "cta": "COMMENT YOUR DAY BELOW"
+ },
+ {
+  "id": "d-02",
+  "type": "day",
+  "mid": "STILL HERE.",
+  "product": "done-in-silence-tee-black",
+  "line": "Still here.",
+  "cta": "COMMENT YOUR DAY BELOW"
+ },
+ {
+  "id": "d-03",
+  "type": "day",
+  "mid": "NOBODY'S WATCHING. GOOD.",
+  "product": "done-in-silence-hoodie-black",
+  "line": "Nobody's watching. Good.",
+  "cta": "COMMENT YOUR DAY BELOW"
+ },
+ {
+  "id": "d-04",
+  "type": "day",
+  "mid": "TIRED. SHOWED UP ANYWAY.",
+  "product": "nobody-claps-tee-black",
+  "line": "Tired. Showed up anyway.",
+  "cta": "COMMENT YOUR DAY BELOW"
+ },
+ {
+  "id": "d-05",
+  "type": "day",
+  "mid": "SMALL REP. BIG STREAK.",
+  "product": "done-in-silence-tee-black",
+  "line": "Small rep. Big streak.",
+  "cta": "COMMENT YOUR DAY BELOW"
+ },
+ {
+  "id": "d-06",
+  "type": "day",
+  "mid": "QUIET DAY. DONE.",
+  "product": "done-in-silence-hoodie-black",
+  "line": "Quiet day. Done.",
+  "cta": "COMMENT YOUR DAY BELOW"
+ },
+ {
+  "id": "d-07",
+  "type": "day",
+  "mid": "DIDN'T FEEL LIKE IT. DID IT.",
+  "product": "nobody-claps-tee-black",
+  "line": "Didn't feel like it. Did it.",
+  "cta": "COMMENT YOUR DAY BELOW"
+ },
+ {
+  "id": "d-08",
+  "type": "day",
+  "mid": "ANOTHER LINE ON THE WALL.",
+  "product": "done-in-silence-tee-black",
+  "line": "Another line on the wall.",
+  "cta": "COMMENT YOUR DAY BELOW"
+ },
+ {
+  "id": "d-09",
+  "type": "day",
+  "mid": "RAIN OR NOT. DONE.",
+  "product": "done-in-silence-hoodie-black",
+  "line": "Rain or not. Done.",
+  "cta": "COMMENT YOUR DAY BELOW"
+ },
+ {
+  "id": "d-10",
+  "type": "day",
+  "mid": "THE STREAK IS THE POINT.",
+  "product": "nobody-claps-tee-black",
+  "line": "The streak is the point.",
+  "cta": "COMMENT YOUR DAY BELOW"
+ },
+ {
+  "id": "d-11",
+  "type": "day",
+  "mid": "BORING? GOOD. KEEP GOING.",
+  "product": "done-in-silence-tee-black",
+  "line": "Boring? Good. Keep going.",
+  "cta": "COMMENT YOUR DAY BELOW"
+ },
+ {
+  "id": "d-12",
+  "type": "day",
+  "mid": "NO MOTIVATION NEEDED.",
+  "product": "done-in-silence-hoodie-black",
+  "line": "No motivation needed.",
+  "cta": "COMMENT YOUR DAY BELOW"
+ },
+ {
+  "id": "d-13",
+  "type": "day",
+  "mid": "ONE MORE LINE.",
+  "product": "nobody-claps-tee-black",
+  "line": "One more line.",
+  "cta": "COMMENT YOUR DAY BELOW"
+ },
+ {
+  "id": "d-14",
+  "type": "day",
+  "mid": "SHOWED UP. THAT'S IT.",
+  "product": "done-in-silence-tee-black",
+  "line": "Showed up. That's it.",
+  "cta": "COMMENT YOUR DAY BELOW"
+ },
+ {
+  "id": "d-15",
+  "type": "day",
+  "mid": "MOST QUIT BY NOW. NOT US.",
+  "product": "done-in-silence-hoodie-black",
+  "line": "Most quit by now. Not us.",
+  "cta": "COMMENT YOUR DAY BELOW"
+ },
+ {
+  "id": "d-16",
+  "type": "day",
+  "mid": "STILL COUNTING.",
+  "product": "nobody-claps-tee-black",
+  "line": "Still counting.",
+  "cta": "COMMENT YOUR DAY BELOW"
+ },
+ {
+  "id": "d-17",
+  "type": "day",
+  "mid": "COLD MORNING. DONE.",
+  "product": "done-in-silence-tee-black",
+  "line": "Cold morning. Done.",
+  "cta": "COMMENT YOUR DAY BELOW"
+ },
+ {
+  "id": "d-18",
+  "type": "day",
+  "mid": "DAY BY DAY.",
+  "product": "done-in-silence-hoodie-black",
+  "line": "Day by day.",
+  "cta": "COMMENT YOUR DAY BELOW"
+ },
+ {
+  "id": "d-19",
+  "type": "day",
+  "mid": "NO DAYS OFF. JUST LIGHTER DAYS.",
+  "product": "nobody-claps-tee-black",
+  "line": "No days off. Just lighter days.",
+  "cta": "COMMENT YOUR DAY BELOW"
+ },
+ {
+  "id": "d-20",
+  "type": "day",
+  "mid": "THE WORK DOESN'T CARE HOW YOU FEEL.",
+  "product": "done-in-silence-tee-black",
+  "line": "The work doesn't care how you feel.",
+  "cta": "COMMENT YOUR DAY BELOW"
+ },
+ {
+  "id": "d-21",
+  "type": "day",
+  "mid": "SILENT PROGRESS.",
+  "product": "done-in-silence-hoodie-black",
+  "line": "Silent progress.",
+  "cta": "COMMENT YOUR DAY BELOW"
+ },
+ {
+  "id": "d-22",
+  "type": "day",
+  "mid": "HEAD DOWN. LINE UP.",
+  "product": "nobody-claps-tee-black",
+  "line": "Head down. Line up.",
+  "cta": "COMMENT YOUR DAY BELOW"
+ },
+ {
+  "id": "d-23",
+  "type": "day",
+  "mid": "NOBODY CLAPS. KEEP GOING.",
+  "product": "done-in-silence-tee-black",
+  "line": "Nobody claps. Keep going.",
+  "cta": "COMMENT YOUR DAY BELOW"
+ },
+ {
+  "id": "d-24",
+  "type": "day",
+  "mid": "WEEK DONE. QUIETLY.",
+  "product": "done-in-silence-hoodie-black",
+  "line": "Week done. Quietly.",
+  "cta": "COMMENT YOUR DAY BELOW"
+ },
+ {
+  "id": "d-25",
+  "type": "day",
+  "mid": "STREAK ALIVE.",
+  "product": "nobody-claps-tee-black",
+  "line": "Streak alive.",
+  "cta": "COMMENT YOUR DAY BELOW"
+ },
+ {
+  "id": "d-26",
+  "type": "day",
+  "mid": "CONSISTENCY IS QUIET.",
+  "product": "done-in-silence-tee-black",
+  "line": "Consistency is quiet.",
+  "cta": "COMMENT YOUR DAY BELOW"
+ },
+ {
+  "id": "d-27",
+  "type": "day",
+  "mid": "EARNED, NOT POSTED.",
+  "product": "done-in-silence-hoodie-black",
+  "line": "Earned, not posted.",
+  "cta": "COMMENT YOUR DAY BELOW"
+ },
+ {
+  "id": "d-28",
+  "type": "day",
+  "mid": "REPEAT.",
+  "product": "nobody-claps-tee-black",
+  "line": "Repeat.",
+  "cta": "COMMENT YOUR DAY BELOW"
+ },
+ {
+  "id": "d-29",
+  "type": "day",
+  "mid": "UNSEEN WORK. DAY DONE.",
+  "product": "done-in-silence-tee-black",
+  "line": "Unseen work. Day done.",
+  "cta": "COMMENT YOUR DAY BELOW"
+ },
+ {
+  "id": "d-30",
+  "type": "day",
+  "mid": "KEEP THE LINE GOING.",
+  "product": "done-in-silence-hoodie-black",
+  "line": "Keep the line going.",
+  "cta": "COMMENT YOUR DAY BELOW"
  }
 ]

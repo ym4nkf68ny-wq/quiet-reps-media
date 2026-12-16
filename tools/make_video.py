@@ -50,6 +50,8 @@ def tee_frame(theta):
     im.alpha_composite(al); return im
 STORY=spec.get('type')=='story'
 hook=spec.get('hook',['']); mid=spec.get('mid','DO IT ANYWAY.')
+CTA=spec.get('cta','COMMENT YOUR REPS TODAY')
+DAY=spec.get('day')
 if STORY:
     title=spec['title']; items=spec['items']; PER=1.9
     T0=2.2; TE=T0+PER*len(items); DUR=TE+3.2
@@ -92,12 +94,22 @@ else:
                 c=im.resize((int(W*z),int(H*z))); im=c.crop(((c.width-W)//2,(c.height-H)//2,(c.width-W)//2+W,(c.height-H)//2+H)); d=ImageDraw.Draw(im)
         elif t<T2:
             tt=t-T1; a=1-ease((tt-3.2)/0.4); n=min(4,int(tt/0.45)+1); sl=ease((tt-1.9)/0.35) if tt>1.9 else 0
-            tally(d,W/2,860,380,30,n,a,sl); text(d,1180,mid,fit(mid,bold),ease((tt-2.3)/0.5)*a,track=10)
+            if DAY:
+                full=DAY//5; rem=DAY%5; shown=min(73,int(full*ease(tt/1.8))+1)
+                for g in range(73):
+                    cx=150+(g%8)*111; cy=520+(g//8)*72
+                    if g<shown and g<full: tally(d,cx,cy,44,5,4,a,1)
+                    elif g==full and tt>1.8: tally(d,cx,cy,44,5,rem,a,0)
+                    else: tally(d,cx,cy,44,3,4,a*0.12,1)
+                text(d,1260,mid,fit(mid,bold),ease((tt-2.3)/0.5)*a,track=10)
+            else:
+                tally(d,W/2,860,380,30,n,a,sl); text(d,1180,mid,fit(mid,bold),ease((tt-2.3)/0.5)*a,track=10)
         else:
             tt=t-T2; a=ease(tt/0.6); x=max(0,min(1,(tt-0.9)/5.0)); rot=(0.5-0.5*math.cos(math.pi*x))*TURN
             im=Image.blend(im,tee_frame(rot),a); d=ImageDraw.Draw(im)
             text(d,330,'QUIET REPS',black,ease((tt-0.2)/0.4),track=14)
             text(d,470,'DONE IN SILENCE.',light,ease((tt-0.5)/0.4),col=170,track=12)
+            text(d,1580,CTA,small,ease((tt-5.6)/0.5),col=255,track=6)
             text(d,1650,'-15% CODE FIRSTREP',small,ease((tt-6.0)/0.5),col=230,track=6)
             text(d,1720,'link in bio',small,ease((tt-6.2)/0.5),col=170,track=6)
         g=Image.fromarray(grain[f%6]).resize((W,H)).convert('L')
