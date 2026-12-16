@@ -5,6 +5,7 @@ from PIL import Image, ImageDraw, ImageFont
 spec=json.load(open(sys.argv[1])); OUT=sys.argv[2]
 W,H,FPS=1080,1920,30
 PRODUCTS={ # page-order indices: front, side, back, side ; turn = degrees of rotation (ends on hero side)
+ '2027-365-reps-tee':([1,2,4,3],360),
  'nobody-claps-tee-black':([1,3,6,4],360),
  'done-in-silence-tee-black':([1,3,5,4],540),
  'done-in-silence-hoodie-black':([1,4,6,5],540),
