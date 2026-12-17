@@ -18,11 +18,21 @@ pick=[]
 for typ in order[:need]:
     pool=[b for b in fresh if b.get('type','product')==typ and b not in pick] or [b for b in bank if b.get('type','product')==typ and b not in pick]
     pick.append(pool[0])
+CTAS=[("TRAIN ALONE? COMMENT ME","Train alone? Comment ME. Let's see how many of us there are 🤫"),
+ ("SHOWED UP TODAY? COMMENT YES","Showed up today? Comment YES. No excuses in the comments."),
+ ("RATE YOUR DAY 1-10 IN COMMENTS","Rate your discipline today 1–10. Be honest 👇"),
+ ("WHAT TIME DID YOU TRAIN?","What time did you train today? Early birds vs night grinders 👇"),
+ ("TODAY IN ONE WORD. GO.","Describe today in ONE word 👇"),
+ ("TAG SOMEONE WHO NEEDS THIS","Tag someone who works in silence 👇"),
+ ("REST DAY OR NO DAYS OFF?","Rest day or no days off? Defend your answer 👇"),
+ ("WRITE 'DONE' WHEN YOU'RE DONE","Write DONE when today's reps are finished. I'll check 👇")]
+import hashlib
+def cta_for(i): return CTAS[int(hashlib.md5(i.encode()).hexdigest(),16)%len(CTAS)]
 files={}
 for i,b in enumerate(pick,1):
     out=f"videos/{DATE}{os.environ.get('SUF','')}_{b['id']}.mp4"
     spec=dict(b); spec['seed']=i+len(st['used'])
-    if os.environ.get('CTA'): spec['cta']=os.environ['CTA']
+    spec['cta']=os.environ.get('CTA') or cta_for(b['id'])[0]
     if b.get('type')=='day':
         n=(datetime.date.fromisoformat(DATE)-datetime.date(2026,12,31)).days; spec['day']=n
         spec['hook']=[f"DAY {n}/365"]; spec['line']=f"Day {n}/365. {b['line']}"; b=spec; pick[i-1]=b
@@ -45,7 +55,7 @@ for net,lst in slots.items():
     for hm,n in lst:
         f,b=files[n]
         due=datetime.datetime.fromisoformat(f"{DATE}T{hm}:00").replace(tzinfo=tz).isoformat()
-        cap=f"{b['line']} 🤫\n\n{os.environ.get('CAPCTA','How many reps did you do today? Comment 👇')}\n\nQUIET REPS — clothing for the work nobody sees.\nFirst 50 orders: -15% with code FIRSTREP (link in bio).\n\n#quietreps #discipline #gymmotivation #selfimprovement #grindinsilence"
+        cap=f"{b['line']} 🤫\n\n{os.environ.get('CAPCTA') or cta_for(b['id'].split('/')[0])[1]}\n\nQUIET REPS — clothing for the work nobody sees.\nFirst 50 orders: -15% with code FIRSTREP (link in bio).\n\n#quietreps #discipline #gymmotivation #selfimprovement #grindinsilence"
         meta={'tiktok':{"tiktok":{"title":b['line'][:90]}},'instagram':{"instagram":{"type":"reel","shouldShareToFeed":True}},
               'youtube':{"youtube":{"type":"short","title":(b['line']+' #shorts')[:95],"categoryId":"22","privacy":"public","madeForKids":False}}}[net]
         inp={"channelId":CH[net],"text":cap,"assets":[{"video":{"url":RAW+f,"metadata":{"thumbnailOffset":300}}}],"metadata":meta,
