@@ -1197,5 +1197,170 @@
   "product": "2027-365-reps-tee",
   "line": "Keep the line going.",
   "cta": "COMMENT YOUR DAY BELOW"
+ },
+ {
+  "id": "christmas-gym",
+  "type": "product",
+  "hook": [
+   "CHRISTMAS EVE.",
+   "GYM WAS EMPTY."
+  ],
+  "mid": "I WAS THERE.",
+  "product": "done-in-silence-hoodie-black",
+  "line": "Christmas Eve. Gym was empty. I was there."
+ },
+ {
+  "id": "holiday-reps",
+  "type": "product",
+  "hook": [
+   "THEY TOOK A BREAK.",
+   "I TOOK A REP."
+  ],
+  "mid": "THEN ANOTHER.",
+  "product": "nobody-claps-tee-black",
+  "line": "They took a break. I took a rep."
+ },
+ {
+  "id": "no-new-year",
+  "type": "product",
+  "hook": [
+   "DON'T WAIT",
+   "FOR JANUARY."
+  ],
+  "mid": "START TONIGHT.",
+  "product": "done-in-silence-tee-black",
+  "line": "Don't wait for January. Start tonight."
+ },
+ {
+  "id": "cold-hands",
+  "type": "product",
+  "hook": [
+   "COLD HANDS.",
+   "WARM BLOOD."
+  ],
+  "mid": "KEEP MOVING.",
+  "product": "2027-365-reps-tee",
+  "line": "Cold hands. Warm blood. Keep moving."
+ },
+ {
+  "id": "alarm-5",
+  "type": "product",
+  "hook": [
+   "5:00 ALARM.",
+   "NO SNOOZE."
+  ],
+  "mid": "NO WITNESSES.",
+  "product": "done-in-silence-hoodie-black",
+  "line": "5:00 alarm. No snooze. No witnesses."
+ },
+ {
+  "id": "sore-again",
+  "type": "product",
+  "hook": [
+   "SORE FROM YESTERDAY.",
+   "BACK AGAIN TODAY."
+  ],
+  "mid": "QUIETLY.",
+  "product": "nobody-claps-tee-black",
+  "line": "Sore from yesterday. Back again today."
+ },
+ {
+  "id": "no-story",
+  "type": "product",
+  "hook": [
+   "NO STORY.",
+   "NO SELFIE."
+  ],
+  "mid": "JUST THE SET.",
+  "product": "done-in-silence-tee-black",
+  "line": "No story. No selfie. Just the set."
+ },
+ {
+  "id": "empty-roads",
+  "type": "product",
+  "hook": [
+   "EMPTY ROADS.",
+   "FULL LUNGS."
+  ],
+  "mid": "NOBODY WATCHING.",
+  "product": "2027-365-reps-tee",
+  "line": "Empty roads. Full lungs. Nobody watching."
+ },
+ {
+  "id": "last-rep",
+  "type": "product",
+  "hook": [
+   "THE LAST REP",
+   "NOBODY SEES."
+  ],
+  "mid": "COUNTS THE MOST.",
+  "product": "done-in-silence-hoodie-black",
+  "line": "The last rep nobody sees counts the most."
+ },
+ {
+  "id": "weekend-too",
+  "type": "product",
+  "hook": [
+   "SATURDAY?",
+   "STILL A WORKDAY."
+  ],
+  "mid": "FOR ME.",
+  "product": "nobody-claps-tee-black",
+  "line": "Saturday? Still a workday for me."
+ },
+ {
+  "id": "rain-again",
+  "type": "product",
+  "hook": [
+   "RAINING AGAIN.",
+   "STILL SHOWED UP."
+  ],
+  "mid": "AGAIN.",
+  "product": "done-in-silence-tee-black",
+  "line": "Raining again. Still showed up. Again."
+ },
+ {
+  "id": "dont-explain",
+  "type": "product",
+  "hook": [
+   "DON'T EXPLAIN.",
+   "JUST SHOW UP."
+  ],
+  "mid": "EVERY DAY.",
+  "product": "2027-365-reps-tee",
+  "line": "Don't explain. Just show up."
+ },
+ {
+  "id": "quiet-year",
+  "type": "product",
+  "hook": [
+   "NEXT YEAR",
+   "THEY'LL ASK HOW."
+  ],
+  "mid": "YOU KNOW HOW.",
+  "product": "done-in-silence-hoodie-black",
+  "line": "Next year they'll ask how. You'll know how."
+ },
+ {
+  "id": "one-line",
+  "type": "product",
+  "hook": [
+   "ONE DAY.",
+   "ONE LINE."
+  ],
+  "mid": "365 TIMES.",
+  "product": "nobody-claps-tee-black",
+  "line": "One day. One line. 365 times."
+ },
+ {
+  "id": "no-mood",
+  "type": "product",
+  "hook": [
+   "NO MOOD.",
+   "NO MOTIVATION."
+  ],
+  "mid": "STILL DID IT.",
+  "product": "done-in-silence-tee-black",
+  "line": "No mood. No motivation. Still did it."
  }
 ]
