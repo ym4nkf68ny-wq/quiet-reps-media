@@ -66,6 +66,9 @@
   "not-loud",
   "same-time",
   "heavy-quiet",
-  "earned"
+  "earned",
+  "no-crowd",
+  "tired-good",
+  "before-sun"
  ]
 }
