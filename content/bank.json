@@ -1362,5 +1362,170 @@
   "mid": "STILL DID IT.",
   "product": "done-in-silence-tee-black",
   "line": "No mood. No motivation. Still did it."
+ },
+ {
+  "id": "new-year-same",
+  "type": "product",
+  "hook": [
+   "NEW YEAR.",
+   "SAME ALARM."
+  ],
+  "mid": "SAME WORK.",
+  "product": "done-in-silence-hoodie-black",
+  "line": "New year. Same alarm. Same work."
+ },
+ {
+  "id": "no-resolutions",
+  "type": "product",
+  "hook": [
+   "NO RESOLUTIONS.",
+   "JUST REPS."
+  ],
+  "mid": "EVERY DAY.",
+  "product": "nobody-claps-tee-black",
+  "line": "No resolutions. Just reps."
+ },
+ {
+  "id": "jan-gym",
+  "type": "product",
+  "hook": [
+   "JANUARY CROWD",
+   "LEAVES IN FEBRUARY."
+  ],
+  "mid": "YOU STAY.",
+  "product": "done-in-silence-tee-black",
+  "line": "The January crowd leaves in February. You stay."
+ },
+ {
+  "id": "day-two",
+  "type": "product",
+  "hook": [
+   "DAY 1 IS EASY.",
+   "DAY 2 IS THE TEST."
+  ],
+  "mid": "SHOW UP AGAIN.",
+  "product": "2027-365-reps-tee",
+  "line": "Day 1 is easy. Day 2 is the test."
+ },
+ {
+  "id": "boring-works",
+  "type": "product",
+  "hook": [
+   "BORING WORKS.",
+   "REPEAT IT."
+  ],
+  "mid": "365 TIMES.",
+  "product": "done-in-silence-hoodie-black",
+  "line": "Boring works. Repeat it."
+ },
+ {
+  "id": "quiet-proof",
+  "type": "product",
+  "hook": [
+   "NO POST.",
+   "STILL HAPPENED."
+  ],
+  "mid": "PROOF IS IN YOU.",
+  "product": "nobody-claps-tee-black",
+  "line": "No post. Still happened."
+ },
+ {
+  "id": "night-shift",
+  "type": "product",
+  "hook": [
+   "WORKED ALL DAY.",
+   "STILL TRAINED."
+  ],
+  "mid": "NO EXCUSE.",
+  "product": "done-in-silence-tee-black",
+  "line": "Worked all day. Still trained."
+ },
+ {
+  "id": "slow-is-fine",
+  "type": "product",
+  "hook": [
+   "SLOW IS FINE.",
+   "STOPPING ISN'T."
+  ],
+  "mid": "KEEP GOING.",
+  "product": "2027-365-reps-tee",
+  "line": "Slow is fine. Stopping isn't."
+ },
+ {
+  "id": "show-not-tell",
+  "type": "product",
+  "hook": [
+   "DON'T TELL THEM.",
+   "SHOW THEM."
+  ],
+  "mid": "LATER.",
+  "product": "done-in-silence-hoodie-black",
+  "line": "Don't tell them. Show them. Later."
+ },
+ {
+  "id": "empty-mind",
+  "type": "product",
+  "hook": [
+   "PHONE IN THE LOCKER.",
+   "MIND ON THE BAR."
+  ],
+  "mid": "QUIET.",
+  "product": "nobody-claps-tee-black",
+  "line": "Phone in the locker. Mind on the bar."
+ },
+ {
+  "id": "cold-start",
+  "type": "product",
+  "hook": [
+   "COLD START.",
+   "WARM FINISH."
+  ],
+  "mid": "EVERY TIME.",
+  "product": "done-in-silence-tee-black",
+  "line": "Cold start. Warm finish."
+ },
+ {
+  "id": "quiet-climb",
+  "type": "product",
+  "hook": [
+   "NO ONE SAW THE CLIMB.",
+   "THEY'LL SEE THE TOP."
+  ],
+  "mid": "KEEP CLIMBING.",
+  "product": "2027-365-reps-tee",
+  "line": "No one saw the climb. They'll see the top."
+ },
+ {
+  "id": "small-wins",
+  "type": "product",
+  "hook": [
+   "SMALL WIN.",
+   "DAILY."
+  ],
+  "mid": "ADDS UP.",
+  "product": "done-in-silence-hoodie-black",
+  "line": "Small win. Daily. Adds up."
+ },
+ {
+  "id": "alone-again",
+  "type": "product",
+  "hook": [
+   "ALONE AGAIN.",
+   "GOOD."
+  ],
+  "mid": "FOCUS.",
+  "product": "nobody-claps-tee-black",
+  "line": "Alone again. Good. Focus."
+ },
+ {
+  "id": "one-more-day",
+  "type": "product",
+  "hook": [
+   "ONE MORE DAY.",
+   "ONE MORE LINE."
+  ],
+  "mid": "DONE IN SILENCE.",
+  "product": "done-in-silence-tee-black",
+  "line": "One more day. One more line."
  }
 ]
