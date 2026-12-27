@@ -87,6 +87,9 @@
   "dont-explain",
   "t-quiet-year",
   "quiet-year",
-  "one-line"
+  "one-line",
+  "t-count",
+  "no-mood",
+  "new-year-same"
  ]
 }
