@@ -30,9 +30,9 @@ def fit(s,font,maxw=900):
 def text(d,y,s,font,a,col=242,track=0):
     if a<=0: return
     w=d.textlength(s,font=font)+track*(len(s)-1); x=(W-w)/2
-    for ch in s: d.text((x,y),ch,font=font,fill=(col,col,col,int(255*a))); x+=d.textlength(ch,font=font)+track
+    for ch in s: d.text((x,y),ch,font=font,fill=(int(8+(col-8)*min(1,a)),)*3+(255,)); x+=d.textlength(ch,font=font)+track
 def tally(d,cx,cy,h,sw,n,a,sl):
-    w=h*1.33; xs=[cx-w*0.375,cx-w*0.125,cx+w*0.125,cx+w*0.375]; c=(242,242,242,int(255*a))
+    w=h*1.33; xs=[cx-w*0.375,cx-w*0.125,cx+w*0.125,cx+w*0.375]; v=int(8+234*max(0,min(1,a))); c=(v,v,v,255)
     for i in range(n): d.line([(xs[i],cy-h/2),(xs[i],cy+h/2)],fill=c,width=sw)
     if sl>0:
         x0,y0,x1,y1=cx-w*0.55,cy+h*0.33,cx+w*0.55,cy-h*0.33; d.line([(x0,y0),(x0+(x1-x0)*sl,y0+(y1-y0)*sl)],fill=c,width=sw)
